@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — YKS Rotam</title>
+<meta name="description" content="YKS Rotam gizlilik politikası: toplanan veriler, cihazda saklananlar, reklamlar, izinler ve iletişim.">
+<meta name="theme-color" content="#05101F">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#04101F;--deep:#0A1B33;--line:rgba(126,176,255,.16);
+  --blue:#1667E0;--sky:#2AA8FF;--glow:rgba(42,168,255,.35);
+  --text:#EAF1FB;--muted:#94AAC9;
+  --display:'Sora',system-ui,sans-serif;--body:'Manrope',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--body);
+  font-size:16.5px;line-height:1.72;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(800px 420px at 85% -10%, rgba(22,103,224,.22), transparent 62%);
+  background-repeat:no-repeat}
+a{color:var(--sky)}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+
+.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  background:rgba(4,16,31,.72);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--text);
+  font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:17px}
+.brand img{width:34px;height:34px;border-radius:9px}
+.top nav{margin-left:auto;display:flex;gap:24px}
+.top nav a{text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:600}
+.top nav a:hover{color:var(--text)}
+
+.head{padding:64px 0 34px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--sky);margin:0 0 16px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(32px,4.6vw,46px);line-height:1.06;
+  letter-spacing:-.035em;margin:0 0 16px}
+.meta{font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em;margin:0}
+
+.tldr{margin:8px 0 0;background:linear-gradient(120deg,rgba(22,103,224,.20),rgba(9,24,44,.55));
+  border:1px solid var(--line);border-radius:20px;padding:26px 28px}
+.tldr h2{font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.02em;margin:0 0 10px}
+.tldr ul{margin:0;padding-left:20px;color:var(--muted)}
+.tldr li{margin:5px 0}
+.tldr b{color:var(--text)}
+
+.layout{display:grid;grid-template-columns:220px 1fr;gap:56px;padding:52px 0 40px;align-items:start}
+.toc{position:sticky;top:96px;border-left:1px solid var(--line);padding-left:18px}
+.toc p{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);margin:0 0 14px}
+.toc a{display:block;text-decoration:none;color:var(--muted);font-size:14px;padding:5px 0;font-weight:600}
+.toc a:hover{color:var(--text)}
+@media(max-width:880px){.layout{grid-template-columns:1fr;gap:24px}.toc{display:none}}
+
+article section{padding:0 0 40px;border:0}
+article h2{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.025em;
+  margin:0 0 12px;scroll-margin-top:96px}
+article h2 .n{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--sky);
+  margin-right:12px;letter-spacing:.06em}
+article p{margin:0 0 14px;color:#C8D6EA}
+article ul{margin:0 0 14px;padding-left:22px;color:#C8D6EA}
+article li{margin:6px 0}
+article li b,article p b{color:var(--text)}
+.callout{background:rgba(13,33,64,.65);border:1px solid var(--line);border-left:3px solid var(--sky);
+  border-radius:0 14px 14px 0;padding:16px 20px;margin:0 0 16px}
+.callout p{margin:0;font-size:15.5px}
+.en{border-top:1px solid var(--line);margin-top:12px;padding-top:34px}
+.en p,.en li{color:var(--muted);font-size:15.5px}
+.layout{padding-bottom:80px}
+
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <span class="brand"><img src="icon.png" alt="">YKS Rotam</span>
+  </div>
+</header>
+
+<div class="wrap head">
+  <p class="eyebrow">Yasal</p>
+  <h1>Gizlilik Politikası</h1>
+  <p class="meta">YKS Rotam</p>
+</div>
+
+<div class="wrap">
+  <div class="tldr">
+    <h2>Kısaca</h2>
+    <ul>
+      <li><b>Hesap yok.</b> Uygulamayı kullanmak için kayıt olman, e-posta ya da telefon vermen gerekmez.</li>
+      <li><b>Sunucu yok.</b> Sınav tercihlerin, widget ayarların ve deneme geçmişin yalnızca telefonunda saklanır.</li>
+      <li><b>Tek istisna reklamlar.</b> Ücretsiz sürümde Google AdMob reklamları gösterilir; AdMob kendi kurallarıyla cihaz ve reklam kimliği verisi işler.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <aside class="toc">
+    <p>İçindekiler</p>
+    <a href="#s1">Toplanan veriler</a>
+    <a href="#s2">Cihazda saklananlar</a>
+    <a href="#s3">Reklamlar</a>
+    <a href="#s4">İzinler</a>
+    <a href="#s5">Çocukların gizliliği</a>
+    <a href="#s6">Verilerini silmek</a>
+    <a href="#s7">Haklarınız</a>
+    <a href="#s8">Değişiklikler</a>
+    <a href="#s9">İletişim</a>
+    <a href="#en">English summary</a>
+  </aside>
+
+  <article>
+    <section>
+      <h2 id="s1"><span class="n">01</span>Topladığımız veriler</h2>
+      <p>YKS Rotam sizden <b>hiçbir kişisel veri toplamaz</b> ve geliştiriciye ait herhangi bir sunucuya veri göndermez.</p>
+      <p>Uygulama adınızı, e-posta adresinizi, telefon numaranızı veya konumunuzu istemez; rehberinize, fotoğraflarınıza, dosyalarınıza ve mesajlarınıza erişmez; cihazınızda yüklü diğer uygulamaları okumaz. Bu bilgilerin hiçbiri talep edilmediği için kaydedilmesi veya paylaşılması da söz konusu değildir.</p>
+      <p>Uygulamanın çalışması için internet bağlantısı bile gerekli değildir; bağlantı yalnızca reklamların yüklenmesi için kullanılır.</p>
+    </section>
+
+    <section>
+      <h2 id="s2"><span class="n">02</span>Cihazınızda saklanan veriler</h2>
+      <p>Uygulamanın işlevi için gereken bilgiler telefonunuzun kendi belleğinde (Android'in uygulama verisi alanında) tutulur:</p>
+      <ul>
+        <li>Takip ettiğiniz sınavlar ve seçtiğiniz widget rengi</li>
+        <li>Bildirim tercihi ve hatırlatma saati</li>
+        <li>Deneme sayacı ayarlarınız (bölümler ve süreleri)</li>
+        <li>Tamamladığınız denemelerin tarihi ve süresi</li>
+      </ul>
+      <p>Bu veriler cihazdan dışarı çıkmaz, geliştirici tarafından görülemez ve üçüncü taraflarla paylaşılmaz.</p>
+    </section>
+
+    <section>
+      <h2 id="s3"><span class="n">03</span>Reklamlar (Google AdMob)</h2>
+      <p>Uygulama ücretsizdir ve <b>Google AdMob</b> aracılığıyla reklam gösterir. Reklamların sunulması ve ölçülmesi için Google, cihazınıza ait bazı verileri işleyebilir: reklam kimliği (Advertising ID), yaklaşık konum (IP adresinden çıkarılan ülke/şehir düzeyi), cihaz ve işletim sistemi bilgisi ile reklam etkileşimleri.</p>
+      <p>Bu veri işleme Google'ın sorumluluğundadır ve Google'ın kendi politikalarına tabidir:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob ve veri kullanımı</a></li>
+      </ul>
+      <div class="callout">
+        <p><b>Kişiselleştirilmiş reklamları kapatmak:</b> Android'de <i>Ayarlar → Google → Reklamlar</i> yolundan reklam kimliğinizi sıfırlayabilir veya silebilirsiniz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılara uygulama ilk açılışta bir onay ekranı gösterir; tercihinizi uygulama içinden dilediğiniz zaman değiştirebilirsiniz.</p>
+      </div>
+      <p>Uygulamada ayrıca bir analiz (analytics) veya çökme raporlama aracı bulunmamaktadır.</p>
+    </section>
+
+    <section>
+      <h2 id="s4"><span class="n">04</span>İstenen izinler</h2>
+      <ul>
+        <li><b>İnternet erişimi</b> — yalnızca reklamların yüklenmesi için.</li>
+        <li><b>Bildirimler</b> — açtığınız takdirde günlük geri sayım hatırlatması için. İzni reddederseniz uygulamanın kalan tüm özellikleri çalışmaya devam eder.</li>
+        <li><b>Alarm zamanlama</b> — bildirimin seçtiğiniz saatte tetiklenmesi için.</li>
+      </ul>
+      <p>Kamera, mikrofon, konum, rehber ve depolama izinleri istenmez.</p>
+    </section>
+
+    <section>
+      <h2 id="s5"><span class="n">05</span>Çocukların gizliliği</h2>
+      <p>Uygulama üniversite sınavına hazırlanan adaylara yöneliktir ve 13 yaşın altındaki çocuklara yönelik tasarlanmamıştır. Bilerek 13 yaş altı kullanıcılardan veri toplamayız; zaten hiçbir kullanıcıdan kişisel veri toplanmamaktadır.</p>
+    </section>
+
+    <section>
+      <h2 id="s6"><span class="n">06</span>Verilerinizi silmek</h2>
+      <p>Tüm veriler cihazınızda olduğu için silme işlemi tamamen sizin kontrolünüzdedir:</p>
+      <ul>
+        <li>Uygulamayı kaldırmak, ilgili tüm verileri siler.</li>
+        <li>Kaldırmadan silmek isterseniz: <i>Ayarlar → Uygulamalar → YKS Rotam → Depolama → Verileri temizle</i>.</li>
+      </ul>
+      <p>Bize gönderilmiş bir veri olmadığı için ayrıca bir silme talebi göndermenize gerek yoktur.</p>
+    </section>
+
+    <section>
+      <h2 id="s7"><span class="n">07</span>Haklarınız</h2>
+      <p>6698 sayılı KVKK ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) kapsamında kişisel verilerinize erişme, düzeltme, silme ve işlenmesine itiraz etme haklarınız bulunur. YKS Rotam kişisel veri işlemediği için bu haklar uygulamamız açısından kendiliğinden karşılanmaktadır. Reklam ekosistemi kaynaklı veri işleme için Google'a başvurabilir veya reklam kimliğinizi cihaz ayarlarından sıfırlayabilirsiniz.</p>
+    </section>
+
+    <section>
+      <h2 id="s8"><span class="n">08</span>Politikadaki değişiklikler</h2>
+      <p>Bu politika, uygulamaya yeni bir özellik eklendiğinde güncellenebilir. Güncel sürüm her zaman bu adreste yayımlanır. Önemli bir değişiklik olması hâlinde uygulama içinde bilgilendirme yapılır.</p>
+    </section>
+
+    <section>
+      <h2 id="s9"><span class="n">09</span>İletişim</h2>
+      <p>Gizlilikle ilgili soruların veya talebin için yaz: <a href="mailto:talhaoz123@gmail.com">talhaoz123@gmail.com</a>. E-postalara genellikle birkaç iş günü içinde dönüş yapılır.</p>
+    </section>
+
+    <section class="en">
+      <h2 id="en"><span class="n">EN</span>English summary</h2>
+      <p>YKS Rotam is an Android countdown and practice-exam timer app for the Turkish university entrance exam. The app <b>collects no personal data</b>, requires no account, and sends nothing to any server owned by the developer. Your exam preferences, widget settings, reminder time and practice-exam history are stored only on your device and are deleted when you uninstall the app.</p>
+      <p>The free version shows ads through <b>Google AdMob</b>, which may process your advertising ID, coarse IP-based location, device information and ad interactions under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You can reset or delete your advertising ID in <i>Settings → Google → Ads</i>. The app requests only internet access, notification and alarm-scheduling permissions, and contains no analytics or crash-reporting SDK.</p>
+      <p>Questions: <a href="mailto:talhaoz123@gmail.com">talhaoz123@gmail.com</a></p>
+    </section>
+  </article>
+</div>
+
+</body>
+</html>
